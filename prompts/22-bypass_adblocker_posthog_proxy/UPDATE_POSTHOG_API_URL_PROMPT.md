@@ -1,0 +1,1 @@
+Update my PostHog API host to https://g.yourdomain.app

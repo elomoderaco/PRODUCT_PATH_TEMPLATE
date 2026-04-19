@@ -1,0 +1,190 @@
+{
+  "main": {
+    "id": "9ec489bbf6f4b36e",
+    "type": "split",
+    "children": [
+      {
+        "id": "445758e2b737e836",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20aaa01ff44a2526",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "prompts/3.2-technical_document/GENERATE_TECH_DOCUMENTS_PROMPT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "GENERATE_TECH_DOCUMENTS_PROMPT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ff9563dc48e0dbf2",
+    "type": "split",
+    "children": [
+      {
+        "id": "851f2d0eba6af024",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e39a5eab3548eda0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ea60f03564186ec7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "15c1cf4b60c145bc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2d8db2e2b0034e77",
+    "type": "split",
+    "children": [
+      {
+        "id": "28ad268f36a33b4e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "746180492a4d3190",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "prompts/3.2-technical_document/GENERATE_TECH_DOCUMENTS_PROMPT.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for GENERATE_TECH_DOCUMENTS_PROMPT"
+            }
+          },
+          {
+            "id": "3d09e46808b3f777",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "prompts/3.2-technical_document/GENERATE_TECH_DOCUMENTS_PROMPT.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from GENERATE_TECH_DOCUMENTS_PROMPT"
+            }
+          },
+          {
+            "id": "97c0c094d6233717",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "83c85ca23eb98147",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a1c523c0f162c578",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "prompts/3.2-technical_document/GENERATE_TECH_DOCUMENTS_PROMPT.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of GENERATE_TECH_DOCUMENTS_PROMPT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "20aaa01ff44a2526",
+  "lastOpenFiles": [
+    "prompts/3-naming_project/README.md"
+  ]
+}
